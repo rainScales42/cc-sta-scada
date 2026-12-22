@@ -1,10 +1,7 @@
-# cc-mek-scada
-Configurable ComputerCraft SCADA system for multi-reactor control of Mekanism fission reactors with a GUI, automatic safety features, waste processing control, and more! 
+# cc-sta-scada
+Configurable ComputerCraft SCADA system for full dynamic control of Create: Split the Atom fission reactors and systems with a fully featured HMI, automatic safety features, and more!
 
-![GitHub](https://img.shields.io/github/license/MikaylaFischler/cc-mek-scada)
-![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/MikaylaFischler/cc-mek-scada?include_prereleases)
-![GitHub Workflow Status (with branch)](https://img.shields.io/github/actions/workflow/status/MikaylaFischler/cc-mek-scada/check.yml?branch=main&label=main)
-![GitHub Workflow Status (with branch)](https://img.shields.io/github/actions/workflow/status/MikaylaFischler/cc-mek-scada/check.yml?branch=devel&label=devel)
+![GitHub](https://img.shields.io/github/license/rainScales42/cc-sta-scada)
 
 ## Released Component Versions
 
