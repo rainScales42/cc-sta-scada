@@ -22,7 +22,7 @@ local CCMSI_VERSION = "2.5"
 local IS_PKT = pocket ~= nil -- luacheck: ignore pocket
 
 local INSTALL_DIR = "/.install-cache"
-local DEPLOY_DIR = "https://mikaylafischler.github.io/cc-mek-scada/"
+local DEPLOY_DIR = "https://rainScales42.github.io/cc-sta-scada/"
 local MANIFEST_DIR = DEPLOY_DIR.."manifests/"
 local BUILD_DIR = DEPLOY_DIR.."builds/"
 
@@ -344,7 +344,7 @@ end
 
 tsc(colors.magenta)
 if IS_PKT then pln("- SCADA Installer v"..CCMSI_VERSION.." -")
-else pln("-- ComputerCraft Mekanism SCADA Installer v"..CCMSI_VERSION.." --") end
+else pln("-- ComputerCraft Split the Atom SCADA Installer v"..CCMSI_VERSION.." --") end
 white()
 
 -- handle command line options
