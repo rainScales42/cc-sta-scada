@@ -1,7 +1,7 @@
 # CC-STA-SCADA
 Configurable ComputerCraft SCADA system for full dynamic control of Create: Split the Atom fission reactors and systems with a fully featured HMI, automatic safety features, and more!
 
-# THIS IS A FORK
+## THIS IS A FORK
 This repository is a fork of the lovely work of ![MikaylaFischler](https://github.com/MikaylaFischler), ![cc-mek-scada](https://github.com/MikaylaFischler/cc-mek-scada). I have heavily edited pretty much everything here to make it compatible with STA, but the work is originally theirs! Throw some love their way.
 
 ![GitHub](https://img.shields.io/github/license/rainScales42/cc-sta-scada)
