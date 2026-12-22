@@ -6,10 +6,6 @@ Configurable ComputerCraft SCADA system for multi-reactor control of Mekanism fi
 ![GitHub Workflow Status (with branch)](https://img.shields.io/github/actions/workflow/status/MikaylaFischler/cc-mek-scada/check.yml?branch=main&label=main)
 ![GitHub Workflow Status (with branch)](https://img.shields.io/github/actions/workflow/status/MikaylaFischler/cc-mek-scada/check.yml?branch=devel&label=devel)
 
-### Join [the Discord](https://discord.gg/R9NSCkhcwt)!
-
-![Discord](https://img.shields.io/discord/1129075839288496259?logo=Discord&logoColor=white&label=discord)
-
 ## Released Component Versions
 
 Each application and library has its own version, allowing individual component updates to be managed by the installation script.
@@ -35,19 +31,18 @@ Each application and library has its own version, allowing individual component 
 
 Mod Requirements:
 - CC: Tweaked
-- Mekanism v10.1+
+- Create: Split The Atom INDEV+ 
 
 Mod Recommendations:
 - Advanced Peripherals (adds the capability to detect environmental radiation levels)
-- Immersive Engineering (provides bundled redstone, though any mod containing bundled redstone will do)
+- More Red (for bundled redstone)
 
-v10.1+ is required due to the complete support of CC:Tweaked added in Mekanism v10.1
+vINDEV+ is required due to the complete support of CC:Tweaked added in STA INDEV
 
 ## Installation
 
 You can install this on a ComputerCraft computer using either:
-* `wget https://raw.githubusercontent.com/MikaylaFischler/cc-mek-scada/main/ccmsi.lua`
-* `pastebin get sqUN6VUb ccmsi.lua`
+* `wget https://raw.githubusercontent.com/rainScales42/cc-sta-scada/main/ccmsi.lua`
 * Off-line (when HTTP is disabled) installation via [release bundles](https://github.com/MikaylaFischler/cc-mek-scada/wiki/Alternative-Installation-Strategies#release-bundles)
 
 ### Installed Software
@@ -56,17 +51,9 @@ The software installed on your ComputerCraft computers will not appear perfectly
 
 `build/gen_minified.py` is responsible for the minification, and GitHub Actions takes care of running that and publishing builds to GitHub pages using the `.github/workflows/deploy.yml` workflow.
 
-Builds end up at these paths:
-- `https://mikaylafischler.github.io/cc-mek-scada/builds/main/`
-- `https://mikaylafischler.github.io/cc-mek-scada/builds/devel/`
-
-Installation manifests end up at these paths:
-- [`https://mikaylafischler.github.io/cc-mek-scada/manifests/main/install_manifest.json`](https://mikaylafischler.github.io/cc-mek-scada/manifests/main/install_manifest.json)
-- [`https://mikaylafischler.github.io/cc-mek-scada/manifests/devel/install_manifest.json`](https://mikaylafischler.github.io/cc-mek-scada/manifests/devel/install_manifest.json)
-
 ## Contributing
 
-Please reach out to me via Discord, email, or on GitHub issues if you are thinking of making contributions. I started this project as a challenge for myself and have been enjoying having something I can work on in my own way.
+Please reach out if you'd like to contribute~! This fork of CC-MEK-SCADA was made as a pure passion project and will take a lot of effort.
 
 ## [SCADA](https://en.wikipedia.org/wiki/SCADA)
 > Supervisory control and data acquisition (SCADA) is a control system architecture comprising computers, networked data communications and graphical user interfaces for high-level supervision of machines and processes. It also covers sensors and other devices, such as programmable logic controllers, which interface with process plant or machinery.
